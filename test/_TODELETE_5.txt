@@ -1,0 +1,18 @@
+2
+-<soap:Envelope xmlns:soap='http://schemas.xmlsoap.org/soap/envelope/'>
+            <soap:Body>
+                <ns1:linesAvailability xmlns:ns1='http://xmlsoap.grimaldiwebservices.it'>
+                    <ns1:GRI_LinesAvailRQ>
+                        <ns1:userinfo>
+                            <ns1:user>EUROTOURS</ns1:user>
+                            <ns1:password>3UT0Xm7S!</ns1:password>
+                        </ns1:userinfo>
+                    </ns1:GRI_LinesAvailRQ>
+                </ns1:linesAvailability>
+            </soap:Body>
+        </soap:Envelope>
+-https://soagds.grimaldi-app.com/GdsSoap/SoapServices/bpelsoapavailability_client_ep?wsdl
+-array (
+  'CURLOPT_VERBOSE' => true,
+  'CURLOPT_USERPWD' => 'SOAPLIVE:19GrS04p72!',
+)

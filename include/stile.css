@@ -1,0 +1,116 @@
+div{
+	border: 0px #000000 solid;
+}
+
+/*#########################################################*/
+
+.T_contenitori_banner{
+	width: 100%;
+}
+
+.T_contenitori_menu{
+	width: 100%;
+}
+
+.T_contenitore_resto{
+	width: 100%;
+	height: 300px;
+}
+
+/*#########################################################*/
+
+.T_menu{
+	width: 30%;
+	float: left;
+	text-align: right;
+}
+
+.T_contenuti{
+	width: 40%;
+	float: left;
+	text-align: justify;
+}
+
+.T_contenuti1{
+	width: 50%;
+	float: left;
+	text-align: justify;
+}
+
+.T_news{
+	width: 28%;
+	height: 249px;
+	float: left;
+	background: url(../images/news.gif);
+	background-repeat: no-repeat;
+}
+
+.T_spacer_titolo{
+	width: 40%;
+	float: left;
+}
+
+.T_spacer_titolo1{
+	width: 50%;
+	float: left;
+}
+
+.T_apre_port{
+	width: 109px;
+	height: 24px;
+	background:url(../images/apre_port.gif);
+	float: right;
+}
+
+.T_barra_verde{
+	width: 100%;
+	height: 4px;
+	background-color:#5B9D6D;
+	float: left;
+}
+
+/*############# CONTENUTI #############*/
+
+.titolo{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 16px;
+	font-weight: bold;
+	color: #17957D;
+}
+
+.testo{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #000000;
+	line-height: 17px;
+}
+
+/*############# NEWS #############*/
+
+.news_01{
+	width: 100%;
+	line-height: 15px;
+}
+
+.news_02{
+	width: 35px;
+	float: left;
+}
+
+.news_contenuti{
+	width: 153px;
+	float: left;
+}
+
+.news_titolo{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	color: #17957D;
+}
+
+.news_testo{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 9px;
+	color: #000000;
+}

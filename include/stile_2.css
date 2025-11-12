@@ -1,0 +1,97 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {
+  font-family: Verdana, Geneva, sans-serif;
+  	overflow:auto;
+}
+
+
+#container_header {
+	/*margin: 0 auto;*/
+	width:100%;
+	height:auto;
+}
+.logo {
+	/*margin:0 auto;*/
+	width:750px;
+	height:82px;	
+	}
+.briciole {
+	/*margin:0 auto;*/
+	width:740px;
+	height:15px;
+	text-align:right;
+	font-family:Verdana, Geneva, sans-serif;
+	font-size:10px;
+	padding-right:10px;
+	}
+.menu {
+	/*margin:0 auto;*/
+	width:750px;
+	height:18px;
+	border-right:1px solid #000;
+	border-bottom:1px solid #000;
+	border-top:1px solid #000;
+	}
+.box_01 {
+	float:left;
+	width:186px;
+	height:18px;
+	text-align:center;
+	font-size:13px;
+	font-family: Verdana, Geneva, sans-serif;
+	border-left:1px solid #000;
+
+	}
+	
+#container_offerta {
+	overflow:auto;
+	width:auto;
+	height:auto;
+
+}
+.offerte_trovate {
+	/*margin:0 auto;*/
+	width:750px;
+	height:25px;
+	text-align:center;
+	padding-top:15px;
+	font-weight:bold;
+	font-size:11px;
+	}
+
+#offerta { 
+  /*margin: 0 auto;   per centrare */
+  /*width:10000px;*/
+  height:auto;
+  width:auto;
+}
+.box_02 {
+	float:left;
+	width:186px;
+	height:18px;
+	font-size:13px;
+	font-family: Verdana, Geneva, sans-serif;
+	border-left:1px solid #000;
+	}
+	
+.box_03 {
+	float:left;
+	clear:right;
+	width:186px;
+	height:18px;
+	font-size:13px;
+	font-family: Verdana, Geneva, sans-serif;
+	border-left:1px solid #000;
+	}
+.clear {
+	clear:both;
+	}
+	
+#struttura
+	
+#contenuto {
+  width: 100%;
+}
+

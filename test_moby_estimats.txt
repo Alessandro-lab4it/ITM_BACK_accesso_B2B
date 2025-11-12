@@ -1,0 +1,42 @@
+<?php
+
+
+$xml='<Envelope xmlns="http://schemas.xmlsoap.org/soap/envelope/">
+	<Body>
+		<getEstimates xmlns="http://booking.services.mds_ws.moby.it/">
+			<arg0 xmlns="">
+				<login>
+					<username>033762</username>
+					<password>dw4r</password>
+					<language>en</language>
+					<version>1.0</version>
+				</login>
+				<resident>false</resident>
+				<trip>
+					<adults>1</adults>
+					<tripCode>LO220020241109</tripCode>
+				</trip>
+			</arg0>
+		</getEstimates>
+	</Body>
+</Envelope>';
+
+
+
+$ch = curl_init();
+
+
+$url="https://swst.moby.it/mds/ws/booking?wsdl";  //Test
+//$url="https://swsp.moby.it/mds/ws/booking?wsdl"; //Produzione
+        
+curl_setopt($ch, CURLOPT_URL, $url);
+curl_setopt($ch, CURLOPT_POST, 1);
+curl_setopt($ch, CURLOPT_RETURNTRANSFER, 1);
+curl_setopt($ch, CURLOPT_POSTFIELDS, $xml);
+curl_setopt($ch, CURLOPT_SSL_VERIFYPEER,false);
+$response = curl_exec($ch);
+curl_close($ch);
+
+echo $response;
+
+?>

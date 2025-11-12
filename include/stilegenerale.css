@@ -1,0 +1,401 @@
+BODY {
+	FONT-SIZE: 10pt; FONT-FAMILY: Verdana, sans-serif; BACKGROUND: #ffffff; COLOR: #000000
+}
+
+.testo10 {
+	COLOR: #000000; FONT-SIZE: 10px; FONT-FAMILY: Verdana, sans-serif
+}
+A.testo10:link {
+	COLOR: #000000; TEXT-DECORATION: underline; FONT-FAMILY: Verdana, sans-serif
+}
+A.testo10:visited {
+	COLOR: #000000; TEXT-DECORATION: underline; FONT-FAMILY: Verdana, sans-serif
+}
+A.testo10:hover {
+	COLOR: #000000; TEXT-DECORATION: none; FONT-FAMILY: Verdana, sans-serif
+}
+
+.oliva {
+	COLOR: #595937; FONT-FAMILY: Verdana, sans-serif
+}
+
+.fatto {
+	COLOR: #999933; FONT-FAMILY: Verdana, sans-serif
+}
+
+.aperto {
+	COLOR: #6699CC; FONT-FAMILY: Verdana, sans-serif
+}
+
+.nonfatto {
+	COLOR: #FF0000; FONT-FAMILY: Verdana, sans-serif
+}
+
+A:link {
+	COLOR: #000066; TEXT-DECORATION: underline; FONT-FAMILY: Verdana, sans-serif
+}
+A:visited {
+	COLOR: #000066; TEXT-DECORATION: underline; FONT-FAMILY: Verdana, sans-serif
+}
+A:hover {
+	COLOR: #0000ff; TEXT-DECORATION: none; FONT-FAMILY: Verdana, sans-serif
+}
+
+A.senzalinea:link {
+	COLOR: #000066; TEXT-DECORATION: none; FONT-FAMILY: Verdana, sans-serif
+}
+A.senzalinea:visited {
+	COLOR: #000066; TEXT-DECORATION: none; FONT-FAMILY: Verdana, sans-serif
+}
+A.senzalinea:hover {
+	COLOR: #0000ff; TEXT-DECORATION: underline; FONT-FAMILY: Verdana, sans-serif
+}
+
+.piede {
+	FONT-SIZE: 10px; COLOR: #FFFFFF; TEXT-DECORATION: none; FONT-FAMILY: Verdana, sans-serif
+}
+A.piede:link {
+	FONT-SIZE: 10px; COLOR: #FFFFFF; TEXT-DECORATION: none; FONT-FAMILY: Verdana, sans-serif
+}
+A.piede:visited {
+	FONT-SIZE: 10px; COLOR: #FFFFFF; TEXT-DECORATION: none; FONT-FAMILY: Verdana, sans-serif
+}
+A.piede:hover {
+	TEXT-DECORATION: underline; FONT-FAMILY: Verdana, sans-serif
+}
+
+.NavSin {
+	FONT-SIZE: 10px; COLOR: #000000; LINE-HEIGHT: 11px; TEXT-DECORATION: none; FONT-FAMILY: Verdana, sans-serif
+}
+A.NavSin:link {
+	FONT-SIZE: 10px; COLOR: #000000; LINE-HEIGHT: 11px; TEXT-DECORATION: none; FONT-FAMILY: Verdana, sans-serif
+}
+A.NavSin:visited {
+	FONT-SIZE: 10px; COLOR: #000000; LINE-HEIGHT: 11px; TEXT-DECORATION: none; FONT-FAMILY: Verdana, sans-serif
+}
+A.NavSin:hover {
+	TEXT-DECORATION: underline; FONT-FAMILY: Verdana, sans-serif
+}
+
+.NavSinSu {
+	FONT-WEIGHT: bold; FONT-SIZE: 10px; COLOR: #FFFFFF; LINE-HEIGHT: 11px; TEXT-DECORATION: none; FONT-FAMILY: Verdana, sans-serif
+}
+A.NavSinSu:link {
+	FONT-WEIGHT: bold; FONT-SIZE: 10px; COLOR: #FFFFFF; LINE-HEIGHT: 11px; TEXT-DECORATION: none; FONT-FAMILY: Verdana, sans-serif
+}
+A.NavSinSu:visited {
+	FONT-WEIGHT: bold; FONT-SIZE: 10px; COLOR: #FFFFFF; LINE-HEIGHT: 11px; TEXT-DECORATION: none; FONT-FAMILY: Verdana, sans-serif
+}
+A.NavSinSu:hover {
+	FONT-WEIGHT: bold; FONT-SIZE: 10px; COLOR: #FFFFFF; LINE-HEIGHT: 11px; TEXT-DECORATION: none; FONT-FAMILY: Verdana, sans-serif
+}
+
+.NavTop {
+	FONT-SIZE: 10px; COLOR: #000000; LINE-HEIGHT: 11px; TEXT-DECORATION: none; FONT-FAMILY: Verdana, sans-serif
+}
+A.NavTop:link {
+	FONT-SIZE: 10px; COLOR: #000000; LINE-HEIGHT: 11px; TEXT-DECORATION: none; FONT-FAMILY: Verdana, sans-serif
+}
+A.NavTop:visited {
+	FONT-SIZE: 10px; COLOR: #000000; LINE-HEIGHT: 11px; TEXT-DECORATION: none; FONT-FAMILY: Verdana, sans-serif
+}
+A.NavTop:hover {
+	TEXT-DECORATION: underline; FONT-FAMILY: Verdana, sans-serif
+}
+
+.NavTopSu {
+	FONT-WEIGHT: bold; FONT-SIZE: 10px; COLOR: #FFFFFF; LINE-HEIGHT: 11px; TEXT-DECORATION: none; FONT-FAMILY: Verdana, sans-serif
+}
+A.NavTopSu:link {
+	FONT-WEIGHT: bold; FONT-SIZE: 10px; COLOR: #FFFFFF; LINE-HEIGHT: 11px; TEXT-DECORATION: none; FONT-FAMILY: Verdana, sans-serif
+}
+A.NavTopSu:visited {
+	FONT-WEIGHT: bold; FONT-SIZE: 10px; COLOR: #FFFFFF; LINE-HEIGHT: 11px; TEXT-DECORATION: none; FONT-FAMILY: Verdana, sans-serif
+}
+A.NavTopSu:hover {
+	FONT-WEIGHT: bold; FONT-SIZE: 10px; COLOR: #FFFFFF; LINE-HEIGHT: 11px; TEXT-DECORATION: none; FONT-FAMILY: Verdana, sans-serif
+}
+
+.bianco {
+	COLOR: #ffffff; FONT-FAMILY: Verdana, sans-serif
+}
+A.bianco:link {
+	COLOR: #ffffff; TEXT-DECORATION: underline; FONT-FAMILY: Verdana, sans-serif
+}
+A.bianco:visited {
+	COLOR: #ffffff; TEXT-DECORATION: underline; FONT-FAMILY: Verdana, sans-serif
+}
+A.bianco:hover {
+	TEXT-DECORATION: none; FONT-FAMILY: Verdana, sans-serif
+}
+
+.bianco10 {
+	COLOR: #ffffff; FONT-SIZE: 10px; FONT-FAMILY: Verdana, sans-serif
+}
+A.bianco10:link {
+	COLOR: #ffffff; FONT-SIZE: 10px; TEXT-DECORATION: underline; FONT-FAMILY: Verdana, sans-serif
+}
+A.bianco10:visited {
+	COLOR: #ffffff; FONT-SIZE: 10px; TEXT-DECORATION: underline; FONT-FAMILY: Verdana, sans-serif
+}
+A.bianco10:hover {
+	TEXT-DECORATION: none; FONT-FAMILY: Verdana, sans-serif
+}
+
+.nero {
+	COLOR: #000000; TEXT-DECORATION: underline; FONT-FAMILY: Verdana, sans-serif
+}
+A.nero:link {
+	COLOR: #000000; TEXT-DECORATION: underline; FONT-FAMILY: Verdana, sans-serif
+}
+A.nero:visited {
+	COLOR: #000000; TEXT-DECORATION: underline; FONT-FAMILY: Verdana, sans-serif
+}
+A.nero:hover {
+	TEXT-DECORATION: none; FONT-FAMILY: Verdana, sans-serif
+}
+
+.grigioscuro {
+	COLOR: #333333; FONT-FAMILY: Verdana, sans-serif
+}
+A.grigioscuro:link {
+	COLOR: #333333; TEXT-DECORATION: underline; FONT-FAMILY: Verdana, sans-serif
+}
+A.grigioscuro:visited {
+	COLOR: #333333; TEXT-DECORATION: underline; FONT-FAMILY: Verdana, sans-serif
+}
+A.grigioscuro:hover {
+	TEXT-DECORATION: none; FONT-FAMILY: Verdana, sans-serif
+}
+
+.grigioscuro10 {
+	COLOR: #333333; FONT-SIZE: 10px; FONT-FAMILY: Verdana, sans-serif
+}
+A.grigioscuro10:link {
+	COLOR: #333333; FONT-SIZE: 10px; TEXT-DECORATION: underline; FONT-FAMILY: Verdana, sans-serif
+}
+A.grigioscuro10:visited {
+	COLOR: #333333; FONT-SIZE: 10px; TEXT-DECORATION: underline; FONT-FAMILY: Verdana, sans-serif
+}
+A.grigioscuro10:hover {
+	TEXT-DECORATION: none; FONT-FAMILY: Verdana, sans-serif
+}
+
+.rosso {
+	COLOR: #FF0000; FONT-FAMILY: Verdana, sans-serif
+}
+A.rosso:link {
+	COLOR: #FF0000; LINE-HEIGHT: 11px; TEXT-DECORATION: none; FONT-FAMILY: Verdana, sans-serif
+}
+A.rosso:visited {
+	COLOR: #FF0000; LINE-HEIGHT: 11px; TEXT-DECORATION: none; FONT-FAMILY: Verdana, sans-serif
+}
+A.rosso:hover {
+	TEXT-DECORATION: underline; FONT-FAMILY: Verdana, sans-serif
+}
+
+.rosso10 {
+	COLOR: #FF0000; FONT-SIZE: 10px; FONT-FAMILY: Verdana, sans-serif
+}
+A.rosso10:link {
+	COLOR: #FF0000; FONT-SIZE: 10px; LINE-HEIGHT: 11px; TEXT-DECORATION: underline; FONT-FAMILY: Verdana, sans-serif
+}
+A.rosso10:visited {
+	COLOR: #FF0000; FONT-SIZE: 10px; LINE-HEIGHT: 11px; TEXT-DECORATION: underline; FONT-FAMILY: Verdana, sans-serif
+}
+A.rosso10:hover {
+	TEXT-DECORATION: none; FONT-FAMILY: Verdana, sans-serif
+}
+
+.Grigio {
+	COLOR: #999999; FONT-SIZE: 10px; FONT-FAMILY: Verdana, sans-serif
+}
+A.Grigio:link {
+	COLOR: #999999; FONT-SIZE: 10px; TEXT-DECORATION: underline; FONT-FAMILY: Verdana, sans-serif
+}
+A.Grigio:visited {
+	COLOR: #999999; FONT-SIZE: 10px; TEXT-DECORATION: underline; FONT-FAMILY: Verdana, sans-serif
+}
+A.Grigio:hover {
+	COLOR: #999999; TEXT-DECORATION: none; FONT-FAMILY: Verdana, sans-serif
+}
+
+.BreadCrumb {
+	FONT-SIZE: 10px; COLOR: #999999; LINE-HEIGHT: 11px; TEXT-DECORATION: none; FONT-FAMILY: Verdana, sans-serif
+}
+A.BreadCrumb:link {
+	FONT-SIZE: 10px; COLOR: #999999; LINE-HEIGHT: 11px; TEXT-DECORATION: none; FONT-FAMILY: Verdana, sans-serif
+}
+A.BreadCrumb:visited {
+	FONT-SIZE: 10px; COLOR: #999999; LINE-HEIGHT: 11px; TEXT-DECORATION: none; FONT-FAMILY: Verdana, sans-serif
+}
+A.BreadCrumb:hover {
+	TEXT-DECORATION: underline; FONT-FAMILY: Verdana, sans-serif
+}
+.BreadCrumbSu {
+	FONT-SIZE: 10px; COLOR: #000000; LINE-HEIGHT: 11px; TEXT-DECORATION: none; FONT-FAMILY: Verdana, sans-serif
+}
+
+
+table.griglia {
+ border-width: 1px;
+ padding: 0px;
+ font-family: Verdana, sans-serif;
+ font-size: 10px;
+ text-decoration: none;
+ color: #000000;
+ background-color: #404043;
+ line-height: 16px;
+}
+
+th.th {
+ background: #dff4f8;
+ text-align: center;
+}
+
+th.th_rend {
+ background: #dff4f8;
+ text-align: center;
+}
+
+td.tdint {
+ text-align: center;
+ font-weight:bold;
+ background: #27D527;
+ padding-left: 4px;
+ padding-right: 4px;
+ padding-top: 4px;
+ padding-bottom: 4px;
+}
+
+td.tderr {
+ text-align: center;
+ font-weight:bold;
+ background: #FF3300;
+ padding-left: 4px;
+ padding-right: 4px;
+ padding-top: 4px;
+ padding-bottom: 4px;
+}
+
+td.tderr:hover {
+ background: #FF3300;
+ cursor: default;
+}
+
+td.tdeven {
+ background: #CCCCCC;
+ padding-left: 4px;
+ padding-right: 4px;
+ padding-top: 4px;
+ padding-bottom: 4px;
+}
+
+td.tdesec {
+ background: #CCCCCC;
+ padding-left: 4px;
+ padding-right: 4px;
+ padding-top: 4px;
+ padding-bottom: 4px;
+}
+
+td.tdextra {
+ background: #B29B9B;
+ padding-left: 4px;
+ padding-right: 4px;
+ padding-top: 4px;
+ padding-bottom: 4px;
+}
+
+td.tdodd {
+ background: #FFFFFF;
+ padding-left: 4px;
+ padding-right: 4px;
+ padding-top: 4px;
+ padding-bottom: 4px;
+}
+
+td.tdannull {
+ background: #CCCCCC;
+ text-decoration: line-through;
+ padding-left: 4px;
+ padding-right: 4px;
+ padding-top: 4px;
+ padding-bottom: 4px;
+}
+
+td.tdannullst {
+ background: #FFFFFF;
+ text-decoration: line-through;
+ padding-left: 4px;
+ padding-right: 4px;
+ padding-top: 4px;
+ padding-bottom: 4px;
+}
+
+td.tdsel {
+ background: #CC9900;
+ padding-left: 4px;
+ padding-right: 4px;
+ padding-top: 4px;
+ padding-bottom: 4px;
+}
+
+td.tdsel1 {
+ background: #FFCC33;
+ padding-left: 4px;
+ padding-right: 4px;
+ padding-top: 4px;
+ padding-bottom: 4px;
+}
+
+td.tdfineint {
+ text-align: center;
+ font-weight:bold;
+ background: #66CCFF;
+ padding-left: 4px;
+ padding-right: 4px;
+ padding-top: 4px;
+ padding-bottom: 4px;
+}
+
+td.tdop {
+ background: #888888;
+ text-align: center;
+ padding-left: 4px;
+ padding-right: 4px;
+ padding-top: 4px;
+ padding-bottom: 4px;
+ color: #FFFFFF;
+}
+
+td.tdcom {
+ background: #DDDDDD;
+ padding-left: 4px;
+ padding-right: 4px;
+ padding-top: 4px;
+ padding-bottom: 4px;
+ color: #FFFFFF;
+}
+
+td.tdcom a {
+ background: #DDDDDD;
+ padding-left: 0px;
+ padding-right: 0px;
+ padding-top: 0px;
+ padding-bottom: 0px;
+ color: #FFFFFF;
+}
+
+input.numint {
+ background: #ffffff;
+ border: 0px;
+ COLOR: #ff9933;
+ FONT-SIZE: 11px;
+ FONT-FAMILY: Verdana, sans-serif;
+}
+
+td{
+	font-family: Verdana, sans-serif;
+    font-size: 10px;
+}

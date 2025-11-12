@@ -1,0 +1,48 @@
+MODIFICHE 12/02/2018
+- clonazione immagini da offerte
+- upload multiplo immagini
+
+
+FILE
+- /images/ui-anim_basic_16x16.gif
+- /menu/gestione_offerte/template_img.php
+- /menu/gestione_offerte/gestione/footer.php
+- /menu/gestione_offerte/gestione/css/custom.css
+- /menu/gestione_offerte/gestione/js/jquery.fileupload.js
+- /menu/gestione_offerte/gestione/offerte/immagini.php
+- /menu/gestione_offerte/gestione/offerte/query.php
+- /menu/gestione_offerte/gestione/offerte/tabelle_immagini.php
+- /menu/gestione_offerte/gestione/offerte/upload.php
+
+
+DATABASE
+
+CREATE TABLE `offerte_immagini_servizi` AS SELECT id_img, img_title, img_alt FROM `offerte_immagini` WHERE (img_title!='' AND img_title!=' - ') OR (img_alt!='' AND img_alt!=' - ');
+ALTER TABLE `offerte_immagini_servizi` ADD `id_servizio` INT( 11 ) UNSIGNED NOT NULL DEFAULT '0' AFTER `id_img` , ADD INDEX ( `id_servizio` ) ;
+ALTER TABLE `offerte_immagini_servizi` ADD UNIQUE (`id_img`);
+
+CREATE TABLE `offerte_cliente_immagini_servizi` AS SELECT id_img, img_title, img_alt FROM `offerte_cliente_immagini` WHERE (img_title!='' AND img_title!=' - ') OR (img_alt!='' AND img_alt!=' - ');
+ALTER TABLE `offerte_cliente_immagini_servizi` ADD `id_servizio` INT( 11 ) UNSIGNED NOT NULL DEFAULT '0' AFTER `id_img` , ADD INDEX ( `id_servizio` ) ;
+ALTER TABLE `offerte_cliente_immagini_servizi` ADD UNIQUE (`id_img`);
+
+CREATE TABLE IF NOT EXISTS `servizi_ambiente` (
+  `id_servizio_ambiente` int(11) unsigned NOT NULL AUTO_INCREMENT,
+  `data_caricamento_record` timestamp NULL DEFAULT NULL COMMENT 'data caricamento record',
+  `utente_caricamento_record` varchar(25) DEFAULT NULL COMMENT 'utente di caricamento record',
+  `data_modifica_record` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP COMMENT 'data ultima modifica record',
+  `utente_modifica_record` varchar(25) DEFAULT NULL COMMENT 'utente ultima modifica record',
+  `descrizione_servizio_ambiente` varchar(100) DEFAULT NULL,
+  PRIMARY KEY (`id_servizio_ambiente`)
+) ENGINE=MyISAM  DEFAULT CHARSET=utf8 AUTO_INCREMENT=12 ;
+INSERT INTO `servizi_ambiente` (`id_servizio_ambiente`, `data_caricamento_record`, `utente_caricamento_record`, `data_modifica_record`, `utente_modifica_record`, `descrizione_servizio_ambiente`) VALUES
+(1, NULL, NULL, '2018-02-15 09:38:33', NULL, 'animazione'),
+(2, NULL, NULL, '2018-02-15 09:38:33', NULL, 'area wellness'),
+(3, NULL, NULL, '2018-02-15 09:38:48', NULL, 'bar'),
+(4, NULL, NULL, '2018-02-15 09:38:48', NULL, 'camera'),
+(5, NULL, NULL, '2018-02-15 09:39:09', NULL, 'panorama'),
+(6, NULL, NULL, '2018-02-15 09:39:09', NULL, 'piscina'),
+(7, NULL, NULL, '2018-02-15 09:39:28', NULL, 'reception'),
+(8, NULL, NULL, '2018-02-15 09:39:28', NULL, 'ristorante'),
+(9, NULL, NULL, '2018-02-15 09:39:48', NULL, 'sala colazioni'),
+(10, NULL, NULL, '2018-02-15 09:39:48', NULL, 'spiaggia'),
+(11, NULL, NULL, '2018-02-15 09:39:55', NULL, 'struttura');

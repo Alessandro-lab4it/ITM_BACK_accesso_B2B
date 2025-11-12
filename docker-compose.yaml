@@ -1,0 +1,32 @@
+version: "3"
+services: 
+    
+    web:
+        image: webdevops/php-apache:alpine-php5
+        ports: 
+            - "4600:80"
+        volumes: 
+            - ./:/app
+        depends_on:
+            - db
+        environment:
+            - DB_HOST= db                        
+            - DB_PASSWORD=mypass123
+    db:
+        image: mysql        
+        command: --default-authentication-plugin=mysql_native_password --innodb-strict-mode=OFF --sql_mode=""
+        restart: always
+        environment:            
+            MYSQL_ROOT_PASSWORD: mypass123
+        volumes: 
+                - ./:/app
+
+    phpmyadmin: 
+        image: phpmyadmin/phpmyadmin
+        environment: 
+            MYSQL_ROOT_PASSWORD: mypass123
+            UPLOAD_LIMIT:   "1500M"
+        ports: 
+                - "8087:80"
+        
+            

@@ -1,0 +1,14 @@
+logs
+log_traghetti
+upload
+classes/fpdf
+menu/gestione_offerte/gestione/booking_traghetti/vendor/
+menu/gestione_offerte/gestione/booking_traghetti/.phpintel/
+menu/gestione_offerte/gestione/booking_traghetti/gestione_lista_import/import/
+menu/gestione_offerte/gestione/booking_traghetti/include/DataTables-1.10.18/
+menu/gestione_offerte/gestione/booking_traghetti/include/Responsive-2.2.2/
+menu/gestione_offerte/gestione/booking_traghetti/include/js/libraries/
+menu/gestione_offerte/gestione/booking_traghetti/tickets/
+
+# Snyk Security Extension - AI Rules (auto-generated)
+.github\instructions\snyk_rules.instructions.md

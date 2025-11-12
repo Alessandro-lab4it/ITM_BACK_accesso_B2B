@@ -1,0 +1,15 @@
+<?php
+ $search_localita=$_GET['search_localita'];
+ require_once('funzioni.php');
+ require_once('connection.php');
+
+ $q="select DISTINCT(struttura) from offerte where (localita='$search_localita' AND (mostra = 'S') AND (prenota_dal <= '$data_odierna') AND (prenota_al >= '$data_odierna')) order by localita ASC";
+ $id_q = $db->sql_query($q);
+ $myarray=array();
+ $str="";
+ while($nt=$db->sql_fetchrow($id_q)){
+  $str=$str . "\"$nt[struttura]\"".",";
+ } //while
+ $str=substr($str,0,(strLen($str)-1)); // Rimozione dell'ultimo carattere dalla stringa
+ echo "new Array($str)";
+?>
